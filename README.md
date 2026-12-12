@@ -2,15 +2,12 @@
 
 **Cybersecurity student · Developer · Construction professional**
 
-I'm based in London and enjoy building practical tools while learning about cybersecurity, software development and Linux. My projects range from visual security investigations to applications inspired by my experience on construction sites.
+I'm based in London and enjoy building practical tools while learning about cybersecurity, software development and Linux. I enjoy exploring how technology can solve real-world problems.
 
 ## 🔭 Featured projects
 
 ### [ReconGraph](https://github.com/b1tza-ops/recongraph)
 An open-source OSINT and link-analysis application with a visual desktop interface and CLI. Explore relationships between domains, IPs and other infrastructure, and bring findings together in one place.
-
-### [SteelFind](https://github.com/b1tza-ops/Steel-find-)
-A drawing desk for steel erection: search marks across PDF plans, find their locations and record site progress and notes.
 
 ### [Python Database Reader](https://github.com/b1tza-ops/python-db-reader)
 A Python command-line project for exploring SQLite data, with a focus on readable code and safe database queries.
